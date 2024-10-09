@@ -11,20 +11,19 @@
 # 2 使用
 2.1 安装依赖
 安装tensorboard可视化界面
-pip install tensorboard -i https://pypi.tuna.tsinghua.edu.cn/simple
-***
+* pip install tensorboard -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-pip install tensorboardX -i https://pypi.tuna.tsinghua.edu.cn/simple
+* pip install tensorboardX -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 安装opencv-python
-pip install opencv-contrib-python -i https://pypi.tuna.tsinghua.edu.cn/simple
+* pip install opencv-contrib-python -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 2.2 训练
 训练脚本
-nohup python train.py &
+* nohup python train.py &
 
 数据可视化
-nohup tensorboard --logdir=runs &
+* nohup tensorboard --logdir=runs &
 
 # 3 实验结果
 3.1
